@@ -1,0 +1,62 @@
+version: "3"
+
+tasks:
+  default:
+    cmds:
+      - task --list
+    silent: true
+
+  install:
+    desc: Install dependencies from the lockfile
+    cmds:
+      - pnpm install --frozen-lockfile
+
+  dev:
+    desc: Start the dev server
+    cmds:
+      - node --run dev
+
+  build:
+    desc: Production build
+    cmds:
+      - node --run build
+
+  start:
+    desc: Serve the production build
+    cmds:
+      - node --run start
+
+  lint:
+    desc: Run the linter
+    cmds:
+      - node --run lint
+
+  fmt:
+    desc: Format the code
+    cmds:
+      - node --run fmt
+
+  fmt-check:
+    desc: Check formatting without writing
+    cmds:
+      - node --run fmt:check
+
+  typecheck:
+    desc: Type-check without emitting
+    cmds:
+      - pnpm exec tsc --noEmit
+
+  check:
+    desc: Everything CI checks before it builds
+    deps: [lint, format-check, typecheck]
+
+  fix:
+    desc: Auto-format, then auto-fix lint issues
+    cmds:
+      - node --run format
+      - node --run lint:fix
+
+  clean:
+    desc: Remove build artifacts
+    cmds:
+      - rm -rf .next tsconfig.tsbuildinfo
