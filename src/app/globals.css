@@ -1,13 +1,47 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: var(--custom-bg);
+  --foreground: var(--custom-fg);
+  --custom-bg: #ececea;
+  --custom-fg: #191b18;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-fg: var(--custom-fg);
+  --color-bg: var(--custom-bg);
+
+  --font-mono: var(--font-victor-mono);
+  --font-space-grotesk: var(--font-space-grotesk);
+  --font-arimo: var(--font-arimo);
+  --font-geist-pixel: var(--font-geist-pixel);
+  --font-instrument-serif: var(--font-instrument-serif);
+}
+
+.dark {
+  --background: var(--custom-fg);
+  --foreground: var(--custom-bg);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+  }
+}
+
+@layer components {
+  /* RGB Chromatic Aberration Text Shadow */
+  .text-glitch {
+    text-shadow:
+      -1.5px 0 0 rgba(0, 200, 255, 0.6),
+      1.5px 0 0 rgba(255, 80, 0, 0.6);
+  }
 }

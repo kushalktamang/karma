@@ -44,16 +44,17 @@ tasks:
   typecheck:
     desc: Type-check without emitting
     cmds:
+      - pnpm exec next typegen
       - pnpm exec tsc --noEmit
 
   check:
     desc: Everything CI checks before it builds
-    deps: [lint, format-check, typecheck]
+    deps: [lint, fmt-check, typecheck]
 
   fix:
     desc: Auto-format, then auto-fix lint issues
     cmds:
-      - node --run format
+      - node --run fmt
       - node --run lint:fix
 
   clean:
