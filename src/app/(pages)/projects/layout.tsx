@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 
 export const metadata = {
-  title: "kushalktamang | Projects",
+  title: "Kushal | Projects",
 };
 
 function ProjectsLayout({ children }: { children: ReactNode }) {

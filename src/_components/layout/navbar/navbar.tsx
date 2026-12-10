@@ -13,7 +13,7 @@ type NavProps = {
 };
 
 const ITEM =
-  "transition-opacity duration-150 hover:opacity-100 focus-visible:opacity-100 outline-none";
+  "transition-opacity duration-150 hover:opacity-100 focus-visible:opacity-100 outline-none leading-relaxed tracking-[0.03em]";
 
 function Navbar({ overCover = false }: NavProps) {
   const pathname = usePathname();
