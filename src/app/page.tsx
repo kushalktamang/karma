@@ -1,6 +1,6 @@
-import FrontPage from "@/_components/layout/front-page";
 import MobileNavbar from "@/_components/layout/navbar/mobile-navbar";
 import Navbar from "@/_components/layout/navbar/navbar";
+import { Profile } from "@/_components/layout/profile";
 
 export default function Home() {
   return (
@@ -11,7 +11,7 @@ export default function Home() {
       <MobileNavbar />
       <Navbar />
       <main className="relative z-20 flex h-full flex-col">
-        <FrontPage />
+        <Profile />
       </main>
     </section>
   );

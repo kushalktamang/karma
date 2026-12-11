@@ -21,16 +21,16 @@ function MobileNavbar() {
   return (
     <>
       {/* Single persistent pill — always on top */}
-      <div className="fixed top-[3vw] left-[3vw] right-[3vw] z-50 lg:hidden rounded-full">
+      <div className="fixed top-[3vw] left-[3vw] right-[3vw] z-50 lg:hidden rounded">
         <button
           onClick={() => setOpen((v) => !v)}
-          className="w-full flex items-center justify-between px-[5vw] py-[3.5vw] rounded-full cursor-pointer"
+          className="w-full flex items-center justify-between px-[5vw] py-[3.5vw] rounded cursor-pointer"
           style={{
             background: pillBg,
           }}
         >
           <span
-            className="font-instrument-serif font-normal text-xl tracking-normal text-glitch"
+            className="font-instrument-serif font-normal text-xl tracking-normal"
             style={{ color: fg }}
           >
             kushalktamang
