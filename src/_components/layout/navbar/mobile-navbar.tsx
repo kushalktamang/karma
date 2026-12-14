@@ -7,7 +7,7 @@ import { motion, AnimatePresence } from "motion/react";
 import Link from "next/link";
 import { useState } from "react";
 
-import AnimatedThemeToggler from "../ui/theme-toggle";
+import AnimatedThemeToggler from "../../ui/theme-toggle";
 
 const fg = "var(--foreground)";
 const fgDim = "color-mix(in srgb, var(--foreground) 35%, transparent)";

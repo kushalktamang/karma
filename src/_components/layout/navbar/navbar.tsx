@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-import AnimatedThemeToggler from "../ui/theme-toggle";
+import AnimatedThemeToggler from "../../ui/theme-toggle";
 
 type NavProps = {
   /** The nav is sitting over a dark cover image, so it uses light text whatever the theme. */

@@ -27,12 +27,12 @@ export const Socials = ({ className }: { className?: string }) => (
   <p className={className}>
     {SOCIALS.map(({ label, href }, i) => (
       <span key={label}>
-        {i > 0 && <span className="opacity-40 m-1"> / </span>}
+        {i > 0 && <span className="opacity-50 m-1"> / </span>}
         <a
           href={href}
           target="_blank"
           rel="noopener noreferrer"
-          className={`${UNDERLINE} opacity-40 hover:opacity-100 focus-visible:opacity-100 font-instrument-serif`}
+          className={`${UNDERLINE} opacity-70 hover:opacity-100 focus-visible:opacity-100 font-arimo text-xl`}
         >
           {label}
         </a>

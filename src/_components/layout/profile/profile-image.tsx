@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-import Motion from "../ui/motion";
+import Motion from "../../ui/motion";
 
 function ProfileImage() {
   return (
