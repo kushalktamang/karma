@@ -36,7 +36,7 @@ const links: SocialLink[] = [
 
 const Footer = () => {
   return (
-    <Cover className="font-arimo mt-auto w-full max-w-xl opacity-50">
+    <Cover className="font-arimo mt-auto w-full max-w-md opacity-50">
       <div className="mx-auto max-w-185">
         <div className="mb-5 flex flex-col items-center justify-between md:flex-row md:items-center">
           <div className="mt-7 text-sm uppercase">© 2026 Kushal Tamang.</div>
@@ -53,10 +53,10 @@ const Footer = () => {
                         target: "_blank",
                         rel: "noopener noreferrer",
                       })}
-                      className="group flex items-center justify-center gap-3 text-sm text-stone-500 transition-colors duration-200 hover:text-stone dark:text-gray-300 dark:hover:text-cream sm:p-2"
+                      className="group flex items-center justify-center text-sm text-stone-500 transition-colors duration-200 hover:text-stone dark:text-gray-300 dark:hover:text-cream sm:p-2 gap-1"
                     >
                       <Icon
-                        className="size-5 transition-all duration-200 ease-out group-hover:scale-110 group-hover:rotate-6"
+                        className="size-4 transition-all duration-200 ease-out group-hover:scale-110 group-hover:rotate-6"
                         aria-hidden="true"
                       />
                       <span

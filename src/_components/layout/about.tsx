@@ -1,5 +1,6 @@
-import Cover from "./cover";
-import Motion from "./motion";
+import Cover from "../ui/cover";
+import Line from "../ui/line";
+import Motion from "../ui/motion";
 // import { Socials } from "./socials";
 
 const UNDERLINE =
@@ -7,7 +8,8 @@ const UNDERLINE =
 
 const About = () => {
   return (
-    <Cover className="font-space-grotesk text-md leading-relaxed opacity-70 w-full max-w-sm md:max-w-xl gap-x-4">
+    <Cover className="font-space-grotesk text-md leading-relaxed font-medium w-full max-w-sm md:max-w-md gap-x-4 opacity-50">
+      <Line />
       <Motion>
         <p className="mt-4">
           I started programming because I was curious about how to build a website. The deeper I
