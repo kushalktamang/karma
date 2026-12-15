@@ -28,7 +28,7 @@ function Navbar({ overCover = false }: NavProps) {
       className={cn(
         "fixed inset-x-0 top-0 z-30 flex items-center justify-center gap-9 pt-8 max-lg:hidden",
         "font-instrument-serif text-2xl lowercase",
-        "transition-colors duration-200 [view-transition-name:site-nav]",
+        "transition-colors duration-200 [view-transition-name:site-nav] bg-background",
         overCover ? "text-dark-foreground" : "text-foreground",
       )}
     >

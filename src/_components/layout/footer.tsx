@@ -4,6 +4,7 @@ import { FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
 import { IoMail } from "react-icons/io5";
 
 import Cover from "../ui/cover";
+import Line from "../ui/line";
 
 interface SocialLink {
   label: string;
@@ -37,12 +38,13 @@ const links: SocialLink[] = [
 const Footer = () => {
   return (
     <Cover className="font-arimo mt-auto w-full max-w-md opacity-50">
+      <Line />
       <div className="mx-auto max-w-185">
         <div className="mb-5 flex flex-col items-center justify-between md:flex-row md:items-center">
           <div className="mt-7 text-sm uppercase">© 2026 Kushal Tamang.</div>
 
           <div className="flex space-x-2">
-            <ul className="mt-6 flex flex-wrap items-center gap-y-3 font-libron text-sm text-stone-500 dark:text-gray-300">
+            <ul className="mt-1 md:mt-6 flex flex-wrap items-center gap-y-3 font-libron text-sm">
               {links.map(({ label, href, icon: Icon }) => {
                 const isExternal = href.startsWith("http");
                 return (
@@ -53,7 +55,7 @@ const Footer = () => {
                         target: "_blank",
                         rel: "noopener noreferrer",
                       })}
-                      className="group flex items-center justify-center text-sm text-stone-500 transition-colors duration-200 hover:text-stone dark:text-gray-300 dark:hover:text-cream sm:p-2 gap-1"
+                      className="group flex items-center justify-center text-sm transition-colors duration-200 sm:p-2 gap-1"
                     >
                       <Icon
                         className="size-4 transition-all duration-200 ease-out group-hover:scale-110 group-hover:rotate-6"
